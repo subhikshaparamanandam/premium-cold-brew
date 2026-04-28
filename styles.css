@@ -7,8 +7,8 @@
     --color-text-muted: #e8dcc8;
     --color-gold: #c9a84c;
     --color-gold-glow: rgba(201, 168, 76, 0.3);
-    --font-heading: 'Playfair Display', serif;
-    --font-body: 'Inter', sans-serif;
+    --font-heading: 'Syne', sans-serif;
+    --font-body: 'Plus Jakarta Sans', sans-serif;
     --transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
 }
 
